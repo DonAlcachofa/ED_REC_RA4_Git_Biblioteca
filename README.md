@@ -7,4 +7,5 @@ Proyecto de recuperación para practicar Git y GitHub.
 - IntelliJ IDEA o Visual Studio Code
 
 ## Uso
-El proyecto se ejecuta desde el método main de la clase Main.
+## Uso
+Para ejecutar: compilar con javac src/Main.java y lanzar java -cp out Main.
